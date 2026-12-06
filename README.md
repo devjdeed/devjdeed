@@ -1,12 +1,9 @@
 <h1 align="center"> Hi, I'm Ibrahim. <img src="https://github.com/Ibby-debug/Ibby-debug/blob/master/Hi.gif" width="25"></h2>
 <h3 align="center">  Toronto - Montreal ᴄᴀ  📍 </h3>
-<h3 align="center"> Scaling and Optimizing Apps </h3> 
 
 <div align="center">
-    <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor" height="28"/>
-    <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="Typescript" height="28"/>
-  <img src="https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white" alt="Cloudflare" height="28"/>
-  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" height="28"/>
+    <img src="https://img.shields.io/badge/Cursor-000000?style=for-the-badge&logo=cursor&logoColor=white" alt="Cursor"height="28"/>
+    <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white"alt="Claude Code"height="28" />
 </div>
 <br/>
 
